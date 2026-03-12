@@ -1,0 +1,20 @@
+Iowa Gambling Task – Real World Implementation
+
+Requirements:
+- Python 3.10+
+- OpenCV
+- numpy
+- pandas
+- matplotlib
+
+Installation:
+pip install opencv-python numpy pandas matplotlib
+
+Running the experiment:
+python IOWA Gambling Task_seminar.py
+
+Single participant analysis:
+python IOWA Analysis_single_level.py
+
+Group analysis:
+python IOWA Analysis_Group_level.py
